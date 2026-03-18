@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Repository Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">GitHub Repository Finder</h1>
+        
+        <div class="language-selector">
+            <select id="languageSelect" class="language-dropdown">
+                <option value="">Select a Language</option>
+            </select>
+        </div>
+
+        <div id="contentArea" class="content-area">
+            <!-- Content will be dynamically inserted here -->
+        </div>
+
+        <div id="refreshContainer" class="refresh-container hidden">
+            <button id="refreshBtn" class="refresh-btn">Fetch another random repository for the selected language</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
